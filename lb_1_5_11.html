@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5.11</title>
+</head>
+
+<body>
+    <script>
+        x = prompt("Введите x");
+        y = prompt("Введите y");
+        if (x == 0 && y == 0) {
+            alert(`Точка с координатами ${x}, ${y} лежит в начале координат`);
+        }
+        else if (x == 0 && y != 0) {
+            alert(`Точка с координатами ${x}, ${y} лежит на оси x`);
+        }
+        else if (x != 0 && y == 0) {
+            alert(`Точка с координатами ${x}, ${y} лежит на оси y`);
+        }
+
+
+        else if (x > 1 && y > 1) {
+            alert(`точка с координатами ${x}, ${y} лежит в 1 четверти`);
+        }
+        else if (x < 1 && y > 1) {
+            alert(`точка с координатами ${x}, ${y} лежит в 2 четверти`);
+        }
+        else if (x < 1 && y < 1) {
+            alert(`точка с координатами ${x}, ${y} лежит в 3 четверти`);
+        }
+        else {
+            alert(`точка с координатами ${x}, ${y} лежит в 4 четверти`);
+        }
+
+    </script>
+</body>
+
+</html>

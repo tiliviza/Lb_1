@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2_guess_game</title>
+</head>
+
+<body>
+    <script>
+        let rand = Math.floor(Math.random() * 100) + 1;
+        console.log("Загаданное число:" + rand);
+
+        let user_n;
+        let tries = 0;
+
+        while (true) {
+            user_n = prompt("Введите число от 1 до 100");
+            user_n = parseInt(user_n);
+
+            tries++;
+
+            if (user_n > rand) {
+                alert(`${user_n} слишком много!`);
+            }
+            else if (user_n < rand) {
+                alert(`${user_n} слишком мало!`);
+            }
+            else {
+                alert(`${user_n},Вы угадали!`);
+                break;
+            }
+        }
+    </script>
+</body>
+
+</html>

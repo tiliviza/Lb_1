@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5.12</title>
+</head>
+
+<body>
+    <script>
+        age = prompt("Введите свой возраст");
+        age = parseInt(age);
+        if ((age > 120 || age <= 0) && Number.isInteger(age) == true) {
+            alert(`Вы неправильно ввели возраст, ${age} не входит в промежуток 1-120`);
+        }
+        else {
+            alert("Вы правильно ввели возраст");
+        }
+    </script>
+</body>
+
+</html>

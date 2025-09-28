@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>3_quiz</title>
+</head>
+
+<body>
+    <script>
+        let score = 0;
+        alert("Выберите номер ответа (1-3) ");
+
+        let quest1 = prompt("1. Сколько частей у фильма пираты карибского моря? \n1) 3 \n2) 5 \n3) 7");
+        let quest2 = prompt("2. У какой породы кошек серая шерсть? \n1) Шотландская \n2) Сфинкс \n3) Абиссинская");
+        let quest3 = prompt("3. Почему кошки спят почти весь день? \n1) Потому что не надо на работу  \n2) Из-за сочетания инстинктов, особенностей образа жизни \n3) Потому что не надо на учёбу");
+        let quest4 = prompt("4. В какой праздник наряжают ёлку? \n1) В новый год \n2) В каждый праздник \n3) В день рождения папы");
+        let quest5 = prompt("5. На что у многих людей аллергия? \n1) На ранние подъемы \n2) На учёбу \n3)На цветение");
+
+        if (quest1 == "2") {
+            score++;
+        }
+        if (quest2 == "1") {
+            score++;
+        }
+        if (quest3 == "2") {
+            score++;
+        }
+        if (quest4 == "1") {
+            score++;
+        }
+        if (quest5 == "3") {
+            score++;
+        }
+
+        if (score == 0) { document.write(`у вас ${score} баллов из 5! прямо как у автора!`); }
+        if (score >= 1 && score <= 4) { document.write(`у вас ${score} баллов из 5!`); }
+        if (score == 5) { document.write(`у вас ${score} баллов из 5! ура!`); }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5.14</title>
+</head>
+
+<body>
+    <script>
+        first = parseInt(prompt("Введите число"));
+        second = parseInt(prompt("Введите число"));
+        symbol = prompt("Введите знак (+, -, *, /, %)");
+
+        let result;
+        if (symbol === "+") {
+            result = first + second;
+        }
+        else if (symbol === "-") {
+            result = first - second;
+        }
+        else if (symbol === "*") {
+            result = first * second;
+        }
+        else if (symbol === "/") {
+            result = first / second;
+        }
+        else if (symbol === "%") {
+            result = first % second;
+        }
+        alert(`${first} ${symbol} ${second} = ${result}`);
+    </script>
+</body>
+
+</html>

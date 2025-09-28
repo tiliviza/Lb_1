@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>4_rock_game</title>
+</head>
+
+<body>
+    <script>
+        const variants = ["камень", "ножницы", "бумага"];
+        let play_again = true;
+        while (play_again) {
+            let rand_var = Math.floor(Math.random() * variants.length);
+            let user_var = prompt("Выберите: камень, ножницы или бумага");
+            if (user_var == variants[rand_var]) {
+                alert("Ничья!");
+            }
+            else if ((user_var == "камень" && variants[rand_var] == "ножницы") || (user_var == "ножницы" && variants[rand_var] == "бумага") || (user_var == "бумага" && variants[rand_var] == "камень")) {
+                alert("Победили Вы, компьютер выбрал -" + variants[rand_var]);
+            }
+            else if ((user_var == "камень" && variants[rand_var] == "бумага") || (user_var == "ножницы" && variants[rand_var] == "камень") || (user_var == "бумага" && variants[rand_var] == "ножницы")) {
+                alert("Победил компьютер, он выбрал - " + variants[rand_var]);
+
+
+            }
+            let answ = prompt("Желаете продолжить игру? \nда \nнет");
+            if (answ == "да") {
+                play_again = true;
+            }
+            else {
+                play_again = false;
+            }
+
+        }
+    </script>
+</body>
+
+</html>

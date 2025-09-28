@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5.13</title>
+</head>
+
+<body>
+    <script>
+        u_n = prompt("Введите число");
+        u_n = parseInt(u_n);
+        let dividers = [];
+        let c = 1;
+        while (c <= u_n) {
+            if (u_n % c == 0) {
+                dividers.push(c);
+            }
+            c++;
+        }
+        alert(`Делители числа ${u_n}:  ${dividers.join`, `}`);
+    </script>
+</body>
+
+</html>

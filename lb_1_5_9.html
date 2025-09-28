@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5.9</title>
+</head>
+
+<body>
+    <script>
+        n_3 = prompt("Введите трёхзначное число");
+        if (n_3[0] == n_3[1] && n_3[1] == n_3[2]) {
+            alert(`Равы все цифры числа ${n_3}`);
+        }
+        else if (n_3[0] == n_3[2]) {
+            alert(`Равы 1 и 3 цифры числа ${n_3}`);
+        }
+        else if (n_3[1] == n_3[2]) {
+            alert(`Равы 2 и 3 цифры числа ${n_3}`);
+        }
+        else if (n_3[0] == n_3[1]) {
+            alert(`Равы 1 и 2 цифры числа ${n_3}`);
+        }
+        else {
+            alert(`Все цифры числа ${n_3} разные`);
+        }
+    </script>
+</body>
+
+</html>
